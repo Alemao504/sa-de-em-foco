@@ -1,0 +1,26 @@
+{
+  "overview": "Saúde em Foco is a mobile-friendly health education web app for medical students. It features a themed raffle with smooth animations, Google Drive video integration, user accounts, and an admin panel for managing video content.",
+  "features": [
+    "Email/password login and registration with name, university, state, and city",
+    "Medical theme raffle with spinning animation and confetti effect",
+    "Animated countdown ring (5 seconds) before video plays",
+    "Google Drive video player with autoplay in fullscreen",
+    "Dark screen with 5-minute countdown when no video is available",
+    "Admin panel with fixed credentials to manage video links per theme",
+    "Automatic conversion of Google Drive share links to embeddable format",
+    "All data persisted in localStorage — no server needed",
+    "20 pre-loaded medical themes including Cardiologia, Neurologia, Ortopedia and more",
+    "Mobile-first responsive design"
+  ],
+  "category": "education",
+  "tags": [
+    "health",
+    "medical",
+    "education",
+    "raffle",
+    "mobile",
+    "video",
+    "admin"
+  ],
+  "last_updated": "2026-04-09T00:31:21.392Z"
+}
