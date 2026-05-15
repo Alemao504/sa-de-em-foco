@@ -1,28 +1,30 @@
-# Project Guidance
+# Project Setup Guide
 
-## User Preferences
+## Development Guidelines
 
-[No preferences yet]
+Below are the verified commands and best practices for working on this project.
 
-## Verified Commands
+## Frontend Commands
 
-**Frontend** (run from `src/frontend/`):
+**Location**: Run from `src/frontend/`
 
-- **install**: `pnpm install --prefer-offline`
-- **typecheck**: `pnpm typecheck`
-- **lint fix**: `pnpm fix`
-- **build**: `pnpm build`
+- **install**: `pnpm install --prefer-offline` - Install dependencies
+- **typecheck**: `pnpm typecheck` - Run TypeScript type checking
+- **lint & format**: `pnpm fix` - Fix linting and formatting issues
+- **build**: `pnpm build` - Create production build
 
-**Backend** (run from `src/backend/`):
+## Backend Commands
 
-- **install**: `mops install`
-- **typecheck**: `mops check --fix`
-- **build**: `mops build`
+**Location**: Run from `src/backend/`
 
-**Backend and frontend integration** (run from root):
+- **install**: `mops install` - Install Motoko dependencies
+- **typecheck**: `mops check --fix` - Type check and fix issues
+- **build**: `mops build` - Build backend canister
 
-- **generate bindings**: `pnpm bindgen` This step is necessary to ensure the frontend can call the backend methods.
+## Integration
 
-## Learnings
+**Location**: Run from root directory
 
-[No learnings yet]
+- **generate bindings**: `pnpm bindgen` - Generate TypeScript bindings from backend IDL
+
+## Project Notes
